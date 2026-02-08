@@ -10,7 +10,6 @@
 Установка зависимостей
 pip install selenium pytest webdriver-manager
 
-Запуск проекта
 Запуск сквозного сценария бронирования: python booking_test.py
 Запуск всех тестов через Pytest: pytest tests/
 
@@ -34,4 +33,5 @@ pip install selenium pytest webdriver-manager
 Шаг 8: Ждем подтверждение отправки...
 🎉 УСПЕХ! Модальное окно появилось. Номер вашей заявки: #12780
 Тест завершен корректно, окно закрыто.
+
 Завершение теста...
